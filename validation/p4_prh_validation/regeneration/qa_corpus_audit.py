@@ -18,7 +18,7 @@ from collections import defaultdict
 from huggingface_hub import hf_hub_download
 
 HF="james-ra-henry/Rosetta-Activations"; REV="paper-n250"; TREE="paper_n250"
-STAGE=Path("/home/jhenry/Games2/rosetta_qa_stage"); OUT=Path("/home/jhenry/Games2/Eigan/Rosetta_Program/papers/prh-validation/scripts/qa_sweep_out")
+STAGE=Path("/home/jhenry/Games2/rosetta_qa_stage"); OUT=(Path.home() / "Source/Rosetta_Program/papers/prh-validation/scripts/qa_sweep_out")
 SPLIT_HALF_THR=0.90
 
 def slugify(mid): return mid.replace("/","_").replace("-","_")

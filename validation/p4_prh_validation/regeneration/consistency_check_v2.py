@@ -193,8 +193,7 @@ def main():
     args = ap.parse_args()
     pp = args.preprint or os.environ.get("P4_PREPRINT_V2")
     if not pp:
-        for cand in (Path.home()/"Games2/Eigan/Rosetta_Program/papers/prh-validation/preprint_v2.md",
-                     Path.home()/"Source/Rosetta_Program/papers/prh-validation/preprint_v2.md",
+        for cand in (Path.home()/"Source/Rosetta_Program/papers/prh-validation/preprint_v2.md",
                      Path(__file__).resolve().parents[3]/"papers/prh-validation/preprint_v2.md"):
             if cand.exists(): pp = str(cand); break
     raw = Path(pp).read_text() if pp and Path(pp).exists() else ""

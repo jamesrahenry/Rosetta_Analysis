@@ -169,8 +169,8 @@ def run(cmd: str, timeout: int, extra_env: dict | None = None):
 
 
 def sync_repos() -> None:
-    # PUBLIC jamesrahenry repos — no eigan-ai forks in paper science (James
-    # 2026-07-16). The eigan-ai/extraction fork also renames the package to
+    # PUBLIC jamesrahenry repos — no downstream-project forks in paper science (James
+    # 2026-07-16). The downstream extraction fork also renames the package to
     # `extraction`, so `import rosetta_tools` (which extract.py does) can't
     # resolve against it anyway. Repointed 2026-07-20 off the `-staging` forks,
     # archived read-only when the staging split was retired (2026-07-18);
@@ -188,7 +188,7 @@ def sync_repos() -> None:
         path = os.path.expanduser(f"~/{repo}")
         if os.path.isdir(f"{path}/.git"):
             # A clone may already exist from OTHER flows pointing at the
-            # eigan-ai fork (e.g. ~/rosetta_tools on a shared worker) — a
+            # downstream fork (e.g. ~/rosetta_tools on a shared worker) — a
             # plain pull would silently keep the wrong repo. Re-clone on
             # any origin mismatch.
             r = run(f"git -C {path} remote get-url origin", 60)

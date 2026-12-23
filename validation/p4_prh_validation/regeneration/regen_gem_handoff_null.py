@@ -16,7 +16,7 @@ from huggingface_hub import hf_hub_download
 
 HF = "james-ra-henry/Rosetta-Activations"; REV = "paper-n250"; PAPER_TREE = "paper_n250"
 STAGE = Path("/home/jhenry/Games2/rosetta_handoff_stage")
-OUTDIR = Path("/home/jhenry/Games2/Eigan/Rosetta_Program/papers/prh-validation/scripts/_handoff_null_out")
+OUTDIR = (Path.home() / "Source/Rosetta_Program/papers/prh-validation/scripts/_handoff_null_out")
 N_TRIALS = 25; GLOBAL_SEED = 42
 
 CONCEPTS = ["agency","authorization","causation","certainty","credibility","deception",

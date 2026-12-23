@@ -11,10 +11,10 @@ much of the pipeline's signal could be "just words".
 HARD RULE (James 2026-07-16): the BoW result is a DISCUSSION INPUT. This script
 measures and reports; it draws no paper-text conclusions.
 
-INDEPENDENCE (no Eigan / no CIA leakage — hard requirement 2026-07-16):
+INDEPENDENCE (no downstream / no CIA leakage — hard requirement 2026-07-16):
   * NO CIA data: only the 17 semantic concepts; the CIA-only `obfuscation`
     concept is not touched.
-  * NO Eigan-pipeline leakage: the classifier is built from RAW TEXT ONLY
+  * NO downstream-pipeline leakage: the classifier is built from RAW TEXT ONLY
     (sklearn TF-IDF + logistic regression). No rosetta_tools extraction / CAZ /
     GEM / DOM / activations feed the classifier. The stored Fisher separation is
     READ from caz_<concept>.json purely as the comparison target, never as a

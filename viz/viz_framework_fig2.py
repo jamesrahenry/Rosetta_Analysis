@@ -46,8 +46,6 @@ def _figures_dir() -> Path:
     """First existing caz-framework repo checkout, across dev-box layouts."""
     for base in (
         Path.home() / "Source" / "Rosetta_Program",
-        Path.home() / "Games2" / "Eigan" / "Rosetta_Program",
-        Path.home() / "Eigan" / "Rosetta_Program",
     ):
         if (base / "papers" / "caz-framework").exists():
             return base / "papers" / "caz-framework" / "figures"

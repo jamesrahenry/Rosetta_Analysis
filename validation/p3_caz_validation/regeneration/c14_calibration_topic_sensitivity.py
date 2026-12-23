@@ -19,10 +19,10 @@ tb98f327); covers P4 §4.5's calibration-composition caveat. Two legs:
       ordinary RANDOM split-half cosine. If topic-disjoint agreement is much
       below random-split agreement, the direction is topic-inflated.
 
-INDEPENDENCE (no Eigan / no CIA leakage — hard requirement 2026-07-16):
+INDEPENDENCE (no downstream / no CIA leakage — hard requirement 2026-07-16):
   * NO CIA data: 17 semantic concepts only; the CIA-only `obfuscation` concept
     is untouched.
-  * NO Eigan-pipeline leakage: DOM (centroid difference) and Fisher separation
+  * NO downstream-pipeline leakage: DOM (centroid difference) and Fisher separation
     are recomputed here with self-contained numpy from the stored per-text
     calibration activations — no rosetta_tools extraction/CAZ/GEM code path.
     `dataset` text loader is not even needed (labels come from the stored

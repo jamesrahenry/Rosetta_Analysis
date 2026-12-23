@@ -29,7 +29,7 @@ A single 24 GB card is sufficient (models run sequentially; peak ~16 GB for the
 7B pair in bf16 — no sharding needed). ~30-60 min on an A10/L4, ~15-30 min on an
 A100, plus ~10-20 min of weight download (~31 GB) if the node is cold.
 
-Deployment is handled separately (Eigan/Prefect). Run locally with:
+Deployment is handled separately (Prefect). Run locally with:
     python validation/p2_gem/regeneration/flow_p2_permutation_refreeze.py
 """
 from __future__ import annotations

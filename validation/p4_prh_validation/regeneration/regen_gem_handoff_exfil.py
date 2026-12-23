@@ -205,7 +205,7 @@ def main():
         "revision": REV, "seed": SEED, "n_trials": N_TRIALS,
         "elapsed_s": time.time() - t_start,
     }
-    outdir = Path("/home/jhenry/Games2/Eigan/Rosetta_Program/papers/prh-validation/scripts/_handoff_exfil_out")
+    outdir = (Path.home() / "Source/Rosetta_Program/papers/prh-validation/scripts/_handoff_exfil_out")
     outdir.mkdir(parents=True, exist_ok=True)
     (outdir / "exfil_handoff_recompute_summary.json").write_text(json.dumps(out, indent=2))
     with open(outdir / "exfil_handoff_null_rows.csv", "w", newline="") as f:

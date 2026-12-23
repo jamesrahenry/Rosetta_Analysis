@@ -17,7 +17,7 @@ import json, sys
 from pathlib import Path
 
 for _p in (str(Path.home() / "rosetta_tools"),
-           str(Path.home() / "Games2" / "Eigan" / "Rosetta_Program" / "rosetta_tools")):
+           str(Path.home() / "Source" / "Rosetta_Program" / "rosetta_tools")):
     if _p not in sys.path:
         sys.path.insert(0, _p)
 from rosetta_tools.caz import LayerMetrics, find_caz_regions_scored  # noqa

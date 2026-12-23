@@ -23,8 +23,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from viz_style import THEME, concept_color, layer_ticks
 from rosetta_tools.paths import ROSETTA_RESULTS, ROSETTA_MODELS
 
-_C=[Path.home()/"Source"/"Rosetta_Program"/"papers"/"caz-validation"/"figures",
-    Path.home()/"Games2"/"Eigan"/"Rosetta_Program"/"papers"/"caz-validation"/"figures"]
+_C=[Path.home()/"Source"/"Rosetta_Program"/"papers"/"caz-validation"/"figures"]
 PAPERS_DIR = next((c for c in _C if c.parent.is_dir()), _C[0])
 
 CONCEPTS = [

@@ -22,7 +22,7 @@ REFUSES to write output if the observed breakdown differs.
 Run on the dev machine (needs the RCP git checkout + HF access, no GPU):
 
     python build_corrected_exfiltration_pairs.py \
-        --rcp ~/Games2/Eigan/Rosetta_Concept_Pairs --out <dir>
+        --rcp ~/Source/Rosetta_Program/Rosetta_Concept_Pairs --out <dir>
 
 Written: 2026-07-17 02:10 UTC by claude:exfil-rerun
 """

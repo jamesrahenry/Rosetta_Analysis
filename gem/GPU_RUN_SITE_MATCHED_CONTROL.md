@@ -40,7 +40,7 @@ subset of `ablate_gem.P2_MODELS` (29; the extra is `meta-llama/Llama-3.1-8B`).
   (largest members: pythia-12b, Qwen2.5-14B). A 24 GB A10 works only if the two >9B models run
   8-bit — prefer the 48 GB class to keep all rows same-precision. The four >14B models
   (Qwen-32B/72B, Llama-70B, falcon-40b) are outside `P2_MODELS` and are NOT part of this run.
-- **Orchestration:** Eigan stack per forward policy (Prefect flow + MLflow tracking; deployment
+- **Orchestration:** external orchestration per forward policy (Prefect flow + MLflow tracking; deployment
   target named by James at provision time). `HF_TOKEN` must be set (james-ra-henry personal
   token) — unauthenticated fetches have already cost this program one silent data loss.
 - **Estimated wall/cost:** ~10–16 h, ≈ $20–30 at $1.3–1.8/hr. Models load once each; per-model

@@ -29,8 +29,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 for _p in (str(Path.home() / "rosetta_tools"),
-           str(Path.home() / "Source" / "Rosetta_Program" / "rosetta_tools"),
-           str(Path.home() / "Games2" / "Eigan" / "Rosetta_Program" / "rosetta_tools")):
+           str(Path.home() / "Source" / "Rosetta_Program" / "rosetta_tools")):
     if _p not in sys.path:
         sys.path.insert(0, _p)
 from rosetta_tools.caz import LayerMetrics, find_caz_regions_scored  # noqa: E402
@@ -38,7 +37,7 @@ from rosetta_tools.caz import LayerMetrics, find_caz_regions_scored  # noqa: E40
 DATA = Path.home() / "rosetta_data" / "paper_n250"
 FIG_DIR = Path(os.environ.get(
     "P3_FIGURES_DIR",
-    str(Path.home() / "Games2" / "Eigan" / "Rosetta_Program"
+    str(Path.home() / "Source" / "Rosetta_Program"
         / "papers" / "caz-validation" / "figures")))
 
 CONCEPTS_17 = ['agency', 'authorization', 'causation', 'certainty', 'credibility',

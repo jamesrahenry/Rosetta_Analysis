@@ -115,7 +115,7 @@ def main():
          "per_concept":{c:float(np.mean(v)) for c,v in byc.items()},
          "exfiltration_corrected":float(np.mean(byc["exfiltration"])),"exfiltration_stale":0.092,
          "elapsed_s":time.time()-t0}
-    o=Path("/home/jhenry/Games2/Eigan/Rosetta_Program/papers/prh-validation/scripts/m4_out"); o.mkdir(parents=True,exist_ok=True)
+    o=(Path.home() / "Source/Rosetta_Program/papers/prh-validation/scripts/m4_out"); o.mkdir(parents=True,exist_ok=True)
     (o/"propdepth_corrected.json").write_text(json.dumps(out,indent=2))
     print(f"wrote {o} ({time.time()-t0:.0f}s)",flush=True)
 

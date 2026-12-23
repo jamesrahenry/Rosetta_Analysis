@@ -152,8 +152,8 @@ def main():
               f"range=[{r['loo_mean_cosine_min']:.4f},{r['loo_mean_cosine_max']:.4f}] "
               f"max_shift={r['max_abs_shift']:.4f}")
 
-    out_path = Path("/tmp/claude-1000/-home-eigan-James-Rosetta-Program/"
-                     "0f2f4484-d225-4d1e-a515-f3cc50a8192c/scratchpad/loo_procrustes_results.json")
+    out_path = Path.home() / "rosetta_data" / "scratch" / "loo_procrustes_results.json"
+    out_path.parent.mkdir(parents=True, exist_ok=True)
     with open(out_path, "w") as f:
         json.dump(results, f, indent=2)
     print(f"\nWrote {out_path}")

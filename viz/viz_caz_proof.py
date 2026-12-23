@@ -32,8 +32,7 @@ from rosetta_tools.paths import ROSETTA_MODELS
 from rosetta_tools.caz import find_caz_regions_scored, LayerMetrics
 
 # ── Paths ──────────────────────────────────────────────────────────────────────
-_CANDS = [Path.home() / "Source" / "Rosetta_Program" / "papers" / "caz-validation" / "figures",
-          Path.home() / "Games2" / "Eigan" / "Rosetta_Program" / "papers" / "caz-validation" / "figures"]
+_CANDS = [Path.home() / "Source" / "Rosetta_Program" / "papers" / "caz-validation" / "figures"]
 PAPER_FIG = next((c for c in _CANDS if c.parent.is_dir()), _CANDS[0])
 PAPER_FIG.mkdir(parents=True, exist_ok=True)
 

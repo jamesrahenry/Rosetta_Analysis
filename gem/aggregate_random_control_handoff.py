@@ -6,7 +6,7 @@ Handoff-layer counterpart to aggregate_random_control.py, which aggregates the
 CAZ-*peak*-layer control (`ablation_random_<concept>.json`) for the CAZ
 Validation paper's §6.1. This script aggregates the handoff-layer control
 (`ablation_random_handoff_<concept>.json`, produced by the
-gem_random_direction_handoff Prefect flow in eigan-ai/infra, not by
+gem_random_direction_handoff Prefect flow in a separate downstream project, not by
 ablate_random_direction.py in this repo) for the GEM paper's §5.3.
 
 Differences from the peak-layer version:

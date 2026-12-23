@@ -67,7 +67,7 @@ only. RAW TEXT ONLY — no rosetta_tools extraction / CAZ / DOM / activations fe
 the classifier; the caz JSONs are read purely as the comparison target (depth).
 
 Independence (unchanged from the baseline): 17 semantic concepts only; the
-CIA-only `obfuscation` concept is never touched. No Eigan / CIA leakage.
+CIA-only `obfuscation` concept is never touched. No downstream-project / CIA leakage.
 
 Output (next to this script): c12_bow_ordering_results.json
 Not uploaded to HF and draws no paper-text conclusion — standalone control whose
@@ -88,8 +88,7 @@ import numpy as np
 warnings.filterwarnings("ignore")  # sklearn convergence / degenerate-fold chatter
 
 for _p in (str(Path.home() / "rosetta_tools"),
-           str(Path.home() / "Source" / "Rosetta_Program" / "rosetta_tools"),
-           str(Path.home() / "Games2" / "Eigan" / "Rosetta_Program" / "rosetta_tools")):
+           str(Path.home() / "Source" / "Rosetta_Program" / "rosetta_tools")):
     if _p not in sys.path:
         sys.path.insert(0, _p)
 from rosetta_tools.dataset import load_concept_pairs  # noqa: E402 — TEXT loader only

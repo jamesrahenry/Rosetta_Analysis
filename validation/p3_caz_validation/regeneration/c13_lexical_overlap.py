@@ -7,11 +7,11 @@ much surface vocabulary a pos/neg pair shares, per concept, so a lexical leak
 that a discrimination pipeline could be exploiting is caught before any
 from-scratch G7 corpus rebuild.
 
-INDEPENDENCE (no Eigan / no CIA leakage — hard requirement 2026-07-16):
+INDEPENDENCE (no downstream / no CIA leakage — hard requirement 2026-07-16):
   * NO CIA data: the CIA-only `obfuscation` concept (tokenization-level
     leet/base64 contrasts, excluded from CAZ/PRH by construction) is NOT
     touched — only the 17 semantic concepts.
-  * NO Eigan-pipeline leakage: every statistic here is computed from RAW pair
+  * NO downstream-pipeline leakage: every statistic here is computed from RAW pair
     text alone. This module does not import rosetta_tools' extraction/CAZ/GEM
     machinery and uses none of its DOM vectors, Fisher separations, or
     activations. The only pipeline touchpoint is `dataset.load_concept_pairs`
